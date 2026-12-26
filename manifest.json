@@ -1,0 +1,27 @@
+{
+  "name": "プリントカエ｜数値替えプリント",
+  "short_name": "プリントカエ",
+  "description": "問題のひな形と数の決め方から、数値だけ変えたA・B・C版や一人ひとり違うプリントと解答を自動で作ります。",
+  "id": "/print-kae/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#c2410c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
